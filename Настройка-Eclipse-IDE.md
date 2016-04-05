@@ -1,7 +1,7 @@
-## Скачайте Eclipse Oomph
-Скачать [Eclipse Installer (Oomph)](https://wiki.eclipse.org/Eclipse_Installer)
-
-## Установить Eclipse Installer (Oomph) и запустить мастер настройки
+## Скачайте и установите Eclipse Installer (Oomph)
+* Скачать [Eclipse Installer (Oomph)](https://wiki.eclipse.org/Eclipse_Installer)
+* Установить Eclipse Installer (Oomph)
+* Запустить мастер настройки
 
 ## Переключиться в режим Advanced
 
